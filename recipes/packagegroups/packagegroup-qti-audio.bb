@@ -29,3 +29,4 @@ RDEPENDS:packagegroup-qti-audio += ' \
     tinycompress \
     ${@bb.utils.contains('DISTRO_FEATURES', 'pulseaudio', '${PULSEAUDIO_PKGS}', '', d)} \
 '
+RDEPENDS:packagegroup-qti-audio:remove:volcano = "ar-audiodlkm"
